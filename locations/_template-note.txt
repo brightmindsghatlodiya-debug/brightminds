@@ -1,0 +1,1 @@
+<?php /* Template reference — static HTML generated for each area */ ?>

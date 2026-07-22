@@ -1,0 +1,10 @@
+{
+  "name": "bright-mind-ai-coding-classes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bright Mind AI Coding Classes — static website (Ahmedabad)",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "deploy": "npx --yes vercel --prod"
+  }
+}
